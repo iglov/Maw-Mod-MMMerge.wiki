@@ -8,7 +8,7 @@ This table shows skill proficiencies for different classes.
 - **M**: Master
 - **G**: Grandmaster
 - **S**: Supreme
-- **=**: No change/Not applicable
+- **=**: Not available
 
 | Skill / Class | Archer | WarriorMage | MasterArcher | Sniper | Cleric | Priest | PriestLight | PriestDark | DarkElf | Patriarch | Dragon | GreatWyrm | Druid | GreatDruid | Warlock | ArchDruid | Knight | Cavalier | BlackKnight | Champion | Minotaur | MinotaurLord | Monk | Initiate | Master | Ninja | Paladin | Crusader | Hero | Villain | Ranger | Hunter | BountyHunter | RangerLord | Thief | Rogue | Assassin | Spy | Troll | WarTroll | Vampire | Nosferatu | Sorcerer | Wizard | Necromancer | Lich | ArchMage | Dark Archmage | Peasant | High Priest | Master Wizard | Seraphim | Angel | Archangel | Death Knight | Death Lord | Lich King | Shaman | Sekhem | Marabou | Elementalist | Elemental Adept | Master of Elements |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
